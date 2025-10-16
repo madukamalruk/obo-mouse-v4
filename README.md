@@ -94,7 +94,7 @@ Every part was chosen with precision to balance performance, weight, and efficie
 
 |V1|V2|V3|
 |----|----|----|
-|![](Research/Progress/Prototype_V1_2.jpg)|![](Research/Progress/PrototypeV2_3.jpg)|![](Research/Progress/PrototypeV3_3.jpg)|
+|![](Images/Prototype_V1_2.jpg)|![](Images/PrototypeV2_3.jpg)|![](Images/PrototypeV3_3.jpg)|
 
 ---
 
