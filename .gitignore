@@ -4,3 +4,7 @@ Firmware/Drivers
 Firmware/.cproject
 Firmware/.project
 Firmware/.mxproject
+Firmware/Mice_Firmware Debug.launch
+Firmware/STM32FRGTX_FLASH.ld
+Firmware/STM32FRGTX_RAM.ld
+.vscode

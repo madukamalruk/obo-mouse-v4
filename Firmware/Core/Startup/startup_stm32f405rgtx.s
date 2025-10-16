@@ -54,11 +54,11 @@ defined in linker script */
  * @retval : None
 */
 
-    .section  .text.Reset_Handler
+   .section  .text.Reset_Handler
   .weak  Reset_Handler
   .type  Reset_Handler, %function
-Reset_Handler:  
-  ldr   sp, =_estack     /* set stack pointer */
+
+Reset_Handler:    ldr   sp, =_estack     /* set stack pointer */
   
 /* Call the clock system initialization function.*/
   bl  SystemInit  
@@ -66,7 +66,7 @@ Reset_Handler:
 /* Copy the data segment initializers from flash to SRAM */  
   ldr r0, =_sdata
   ldr r1, =_edata
-  ldr r2, =_sidata
+ 	  ldr r2, =_sidata
   movs r3, #0
   b LoopCopyDataInit
 
@@ -81,6 +81,7 @@ LoopCopyDataInit:
   bcc CopyDataInit
   
 /* Zero fill the bss segment. */
+
   ldr r2, =_sbss
   ldr r4, =_ebss
   movs r3, #0
