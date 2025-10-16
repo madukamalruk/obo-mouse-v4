@@ -166,6 +166,7 @@ Designed using [**EasyEDA**](https://easyeda.com) - a free tool for beginners. O
 |--------|----------|
 | <img src="Images/PCB_1.png" height="600"/> | <img src="Images/PCB_2.jpeg" height="600"/> |
 
+> 💡 *Includes relevant files in the `PCB/` folder.*
 ```bash
 # PCB files and Gerbers:
 PCB/
