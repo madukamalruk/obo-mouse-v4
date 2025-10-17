@@ -1,13 +1,17 @@
+* -> Chosen Component
++ -> Advantage
+- -> Disadvantage
+
 MCU
     *stm32f405
         +have enough pins and speed for our micromouse
-        -no builtin Wireless debugging options available
         +reliable
+        -no builtin Wireless debugging options available
         IDE -> stm32CubeIDE
 
     esp32s3
-        -pins are limited
         +builtin BT&WiFi available for debugging
+        -pins are limited
         IDE -> esp-idf & ArduinoIDE
 
 IR
@@ -62,11 +66,12 @@ Encoders
 
 Display
     HCMS-2903 - speed and compact but no of characters are limited, expensive
-    *SSD1306 (0.96" OLED) - very slow, cheap
+    SSD1306 (0.96" OLED) - very slow, cheap
     SSD1306 (0.91" OLED) - this is also enough and compact
+    (No displays used to save space - Included with 4 indication LEDs and detachable bluetooth module for debugging)
 
 Power ICs
-    *TPS76850 (5V 1A) - low dropout (230mV)
-    *TPS73633 (3V3 400mA) - low dropout (76mV)
+    *TPS76850 (5V 1A) - low dropout (230mV) 
+    *TPS73633 (3V3 400mA) - low dropout (76mV) & reverse voltage protection
     AMS1117 (3V3 800mA) - Dropout voltage is high (1V)
     
