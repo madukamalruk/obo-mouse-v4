@@ -1,21 +1,24 @@
-MIT License
+RoboticGen (Pvt) Ltd Open Source Micromouse Project - OBO Mouse V4
+Copyright (c) 2025 RoboticGen
 
-Copyright (c) 2024
+This repository contains multiple components licensed under different terms:
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Firmware/
+   Licensed under the GNU General Public License v3.0 (GPLv3).
+   You are free to use, modify, and redistribute the firmware source code
+   under the same license, provided you:
+   - Include proper attribution to RoboticGen.
+   - Distribute any derivative works under GPLv3.
+   - Do not use this code for commercial purposes.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Design/, PCB/, Images/ and Research/
+   Licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+   You are free to share and adapt these works for educational and non-commercial purposes,
+   provided that you:
+   - Give appropriate credit to RoboticGen.
+   - Share your contributions under the same license (CC BY-NC-SA 4.0).
+   - Do not use these works for commercial purposes.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+For full license texts, see:
+- Firmware/LICENSE (GPLv3)
+- Design/LICENSE, PCB/LICENSE, Images/LICENSE, Research/LICENSE (CC BY-NC-SA 4.0)
