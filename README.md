@@ -285,7 +285,18 @@ We welcome contributions from the community! Whether you're fixing bugs, improvi
 
 ## 📜 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is open-source for **educational and non-commercial use** only.
+
+- **Firmware:** Licensed under [GNU GPLv3]
+- **Designs, PCBs, Images and Research Documentation:** Licensed under [CC-BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+You **must**:
+- Credit **RoboticGen (Pvt) Ltd** when sharing or modifying.
+- Release your derived works under the same license.
+- Not use this work or any derivative for commercial purposes.
+
+Example attribution:
+> Based on the RoboticGen (Pvt) Ltd Open Source Micromouse Project - OBO Mouse v4 (https://github.com/RoboticGen/obo-mouse-v4)
 
 ---
 
