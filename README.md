@@ -287,7 +287,7 @@ We welcome contributions from the community! Whether you're fixing bugs, improvi
 
 This project is open-source for **educational and non-commercial use** only.
 
-- **Firmware:** Licensed under [GNU GPLv3]
+- **Firmware:** Licensed under [GNU GPLv3](https://www.gnu.org/licenses/gpl-3.0.txt)
 - **Designs, PCBs, Images and Research Documentation:** Licensed under [CC-BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 You **must**:
