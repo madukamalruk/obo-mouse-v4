@@ -300,6 +300,75 @@ Example attribution:
 
 ---
 
+## 🙏 Acknowledgements & The Team
+
+This is not an overnight project. The current state of the Obo-Mouse v4 codebase is the culmination of years of consistent effort and tireless dedication by the robotics enthusiasts at **RoboticGen**. Everything you see here was built on the foundation of hands-on experience, countless iterations of building micromouse robots, and the invaluable knowledge gained from participating in competitions over the years.
+
+A massive thank you to the team who made this open-source release possible:
+
+<br>
+
+<div align="center">
+
+<table>
+<tr>
+
+<td align="center">
+<a href="https://github.com/deepanaishtaweera">
+<img src="https://wsrv.nl/?url=github.com/deepanaishtaweera.png&mask=circle" width="85"/><br />
+</a>
+<sub><b>Deepana</b></sub>
+</td>
+
+<td align="center">
+<a href="https://github.com/SeniruD">
+<img src="https://wsrv.nl/?url=github.com/SeniruD.png&mask=circle" width="85"/><br />
+</a>
+<sub><b>Seniru</b></sub>
+</td>
+
+<td align="center">
+<a href="https://github.com/sanjulagathsara">
+<img src="https://wsrv.nl/?url=github.com/sanjulagathsara.png&mask=circle" width="85"/><br />
+</a>
+<sub><b>Sanjula</b></sub>
+</td>
+
+<td align="center">
+<a href="https://github.com/EvilOdil">
+<img src="https://wsrv.nl/?url=github.com/EvilOdil.png&mask=circle" width="85"/><br />
+</a>
+<sub><b>Odil</b></sub>
+</td>
+
+<td align="center">
+<a href="https://github.com/NimethM">
+<img src="https://wsrv.nl/?url=github.com/NimethM.png&mask=circle" width="85"/><br />
+</a>
+<sub><b>Nimeth</b></sub>
+</td>
+
+<td align="center">
+<a href="https://github.com/namiwijeuom">
+<img src="https://wsrv.nl/?url=github.com/namiwijeuom.png&mask=circle" width="85"/><br />
+</a>
+<sub><b>Namina</b></sub>
+</td>
+
+<td align="center">
+<a href="https://github.com/rajinthanr">
+<img src="https://wsrv.nl/?url=github.com/rajinthanr.png&mask=circle" width="85"/><br />
+</a>
+<sub><b>Rajinthan</b></sub>
+</td>
+
+</tr>
+</table>
+
+</div>
+
+---
+
 ## 📬 Contact & Support
 
 Have questions or need help? Feel free to reach out!
