@@ -1,10 +1,7 @@
-Firmware/.settings
-Firmware/Debug
-Firmware/Drivers
-Firmware/.cproject
-Firmware/.project
+# STM32CubeIDE build output and per-machine IDE state.
+# .project, .cproject and Drivers/ must stay tracked so the project imports and builds.
+Firmware/Debug/
+Firmware/Release/
+Firmware/.settings/
 Firmware/.mxproject
-Firmware/Mice_Firmware Debug.launch
-Firmware/STM32FRGTX_FLASH.ld
-Firmware/STM32FRGTX_RAM.ld
 .vscode
